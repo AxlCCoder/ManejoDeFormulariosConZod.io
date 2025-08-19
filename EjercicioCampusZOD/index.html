@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro con JS y ZOD</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registro de Nuevo Usuario</h1>
+
+        <form id="registroForm" novalidate>
+            <div class="form-group">
+                <label for="nombreCompleto">Nombre Completo</label>
+                <input type="text" id="nombreCompleto" name="nombre" required minLength="3" placeholder="Ingrese su nombre completo">
+                <span class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required placeholder="Escriba su correo electrónico">
+                <span class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" required minlenght="8" required placeholder="Escriba su contraseña">
+                <span class="error-text"></span>
+            </div>
+            <button type="submit">Registrarse</button>
+
+            <div id="mensajeExito" class="success-message"></div>
+
+        </form>
+    </div>
+    <!-- <script type="module" src="https://cdn.jsdelivr.net/npm/zod@3.23.8/lib/index.umd.min.js"></script> -->
+    <script type="module" src="mainCampusEjercicio.js"></script>
+    <!-- sin el type module no me dejara hacer el import y export, ya que esto le indica que se comporta como
+    ESModules lo que permite usar esas palabras -->
+</body>
+</html>
